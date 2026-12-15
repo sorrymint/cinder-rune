@@ -51,6 +51,7 @@
 		padding: 14px 16px;
 		font-size: 16px;
 		color: #222;
+		/* Semi-transparent light gray to match your mockup */
 		background-color: rgba(225, 225, 225, 0.88);
 		border: none;
 		border-radius: 4px;
@@ -86,6 +87,7 @@
 		margin: 0;
 		font-size: 15px;
 		color: white;
+		/* Subtle shadow helps white text stay readable over stone textures */
 		text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
 	}
 
