@@ -1,5 +1,8 @@
 {
 	"files.associations": {
 		"*.css": "tailwindcss"
+	},
+	"json.schemaDownload.trustedDomains": {
+		"https://supabase.com/schemas/": true
 	}
 }
